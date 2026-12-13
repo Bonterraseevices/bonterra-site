@@ -7,4 +7,4 @@ The website for Bonterra Services: residential, condo, common area, office and p
 - `index.html`: the whole site
 - `logo.png`, `hero.jpg`: images
 
-Inquiries go to ngranados@bonterraservices.com.
+Inquiries go to inquiry@bonterraservices.com.
